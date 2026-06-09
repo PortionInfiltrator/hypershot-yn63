@@ -1,4 +1,4 @@
-
+hypershot Script stealth offers the most advanced hypershot Script, with speed and auto-upgrade. Perfect for dominating any match.
 
 
 
